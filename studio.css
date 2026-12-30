@@ -601,7 +601,21 @@ dialog.filmStudio{width:min(1030px,95vw);height:min(835px,94dvh);max-height:96dv
 .wordGuide p {font-size:1rem;margin-top:4px}
 .soonRow {display:flex;align-items:center;gap:12px;font-weight:700;padding:12px 0}
 .coming {display:inline-block;background:#bb9aff1a;color:var(--ac);padding:4px 16px;border-radius:30px;font-size:1rem;font-weight:700}
-.upcomingGuide {margin-top:32px;display:grid;grid-template-columns:4fr 5fr;gap:6%;padding:clamp(24px,4vw,56px);background:radial-gradient(ellipse at top right,#342749,transparent 62%),var(--card)}
+.upcomingGuide {
+  margin-top:32px;
+  display:grid;
+  grid-template-columns:3fr 2fr;
+  gap:20px 6%;
+  padding:clamp(24px,4vw,56px);
+  background:radial-gradient(ellipse at 20% 40%,#483466,transparent 55%),var(--card);
+}
+.shopBook {
+  grid-column:2;
+  grid-row:1 / 3;
+  width:min(100%,345px);
+  justify-self:center;
+  filter:drop-shadow(0 18px 18px #0008);
+}
 .upcomingGuide h3 {font-size:clamp(1.65rem,3vw,2.75rem);line-height:1.35;margin-top:18px;text-wrap:balance}
 .upcomingGuide ul {list-style:none;padding:0;margin:0}
 .upcomingGuide li {display:flex;gap:12px;padding:12px 0}
@@ -609,6 +623,7 @@ dialog.filmStudio{width:min(1030px,95vw);height:min(835px,94dvh);max-height:96dv
 .upcomingGuide svg {flex:none;width:20px;margin-top:2px}
 @media(max-width:1150px){.guideGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:790px){
+  .shopBook {grid-area:auto;width:min(75%,255px);margin:14px 0}
   .guideGrid,.upcomingGuide {grid-template-columns:1fr;gap:14px}
   .wordGuide {flex-wrap:wrap}
   .wordGuide>svg {display:none}
