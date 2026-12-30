@@ -1,8 +1,8 @@
 window.YazanCatalog=[
   {
     "id": "abu-abeer",
-    "title": "من رابط يوتيوب إلى ريل قصصي",
-    "tag": "أبو عبير · مونتاج وموشن جرافيك · EffectCraft",
+    "title": "ريل أبو عبير • من رابط يوتيوب إلى ريل قصصي",
+    "tag": "أبو عبير · ابوعبير · مونتاج وموشن جرافيك · EffectCraft",
     "kind": "guide",
     "detail": "10 صفحات",
     "attachment": "./guides/abu-abeer.pdf",
