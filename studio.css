@@ -569,3 +569,51 @@ dialog.filmStudio{width:min(1030px,95vw);height:min(835px,94dvh);max-height:96dv
 @media(max-width:370px){.filmTile span{font-size:.85rem;padding:3px 6px}.settings{padding-inline:10px}.tones button{width:22px;height:22px}.settings .pair select{padding-inline:7px 20px;background-position:center left 5px}.deliver small{font-size:.75rem}}
 @media(max-height:545px) and (max-width:700px){.monitor{height:32dvh}.viewPort small{display:none}.editorBar{min-height:42px}.monitor{padding-block:5px}}
 
+
+.guideGrid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  margin-top:32px;
+}
+.guideCard,.wordGuide,.upcomingGuide {
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:20px;
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+.guideCard {padding:16px;gap:14px}
+.guideCard small,.wordGuide>svg,.soonRow>svg,.upcomingGuide svg {color:var(--ac)}
+.guideCard h3,.wordGuide h3 {font-size:1.18rem;line-height:1.35}
+.guideCard h3 {min-height:2.7em;margin:5px 0 14px}
+.guideCover {flex:0 0 31%;transition:transform .25s}
+.guideCover:hover {transform:translateY(-4px)}
+.guideCover img {width:100%;display:block;border-radius:5px;box-shadow:0 8px 18px #0005}
+.guideActions {display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.guideActions .btn {padding:8px 13px;min-height:40px;font-size:.96rem;gap:6px}
+.guideActions .plain {font-size:.94rem}
+.guideActions svg {width:17px}
+.wordGuide,.soonRow {margin-top:22px}
+.wordGuide .guideActions {margin-inline-start:auto}
+.wordGuide p {font-size:1rem;margin-top:4px}
+.soonRow {display:flex;align-items:center;gap:12px;font-weight:700;padding:12px 0}
+.coming {display:inline-block;background:#bb9aff1a;color:var(--ac);padding:4px 16px;border-radius:30px;font-size:1rem;font-weight:700}
+.upcomingGuide {margin-top:32px;display:grid;grid-template-columns:4fr 5fr;gap:6%;padding:clamp(24px,4vw,56px);background:radial-gradient(ellipse at top right,#342749,transparent 62%),var(--card)}
+.upcomingGuide h3 {font-size:clamp(1.65rem,3vw,2.75rem);line-height:1.35;margin-top:18px;text-wrap:balance}
+.upcomingGuide ul {list-style:none;padding:0;margin:0}
+.upcomingGuide li {display:flex;gap:12px;padding:12px 0}
+.upcomingGuide li+li {border-top:1px solid var(--line)}
+.upcomingGuide svg {flex:none;width:20px;margin-top:2px}
+@media(max-width:1150px){.guideGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:790px){
+  .guideGrid,.upcomingGuide {grid-template-columns:1fr;gap:14px}
+  .wordGuide {flex-wrap:wrap}
+  .wordGuide>svg {display:none}
+  .wordGuide .guideActions {margin:0}
+  .guideCover {max-width:110px}
+  .guideCard h3 {min-height:0}
+  .upcomingGuide li {font-size:1rem}
+}
